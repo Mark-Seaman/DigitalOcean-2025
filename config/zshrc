@@ -220,6 +220,7 @@ function py {
 }
 
 alias delphi='mount | grep -q tank/delphi || mount_smbfs //mark@100.110.23.25/delphi /mnt/tank/delphi; cd /mnt/tank/delphi && claude'
+alias delphi-ssh='ssh mark@100.110.23.25'
 
 # Start directory
 export PS1="%3~ : "
